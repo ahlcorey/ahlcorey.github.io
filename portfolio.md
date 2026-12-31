@@ -20,7 +20,7 @@
 | 03 | Home Audio System | Spring 2026 | January to May 2026 | Three band equalizer leading into a Class-D amplifier |
 | 04 | Embedded Minesweeper | Spring 2026 | April 2026 | I wrote the C firmware for a game of Minesweeper on a TI MSP432. |
 | 05 | 16-bit Single-Cycle Processor | Fall 2025 | August to December 2025 | Designed 16-bit single-cycle processor, with no control instruction capability. |
-| 06 | Wearable step tracker | Spring 2024 | January to May 2024 | Our team of four built a leg-mounted tracker that sends motion data to a computer. |
+| 06 | Wearable step tracker | Spring 2025 | January to May 2025 | Our team of four built a leg-mounted tracker that sends motion data to a computer. |
 
 ## Engineering Projects
 
@@ -84,11 +84,11 @@
   - Validated using Quartus waveforms to ensure correct operation.
 - **Visual Figures (available on web portfolio):** 1 figure
 
-### Spring 2024
+### Spring 2025
 
 #### 06. Wearable step tracker
 
-- **Dates:** January to May 2024
+- **Dates:** January to May 2025
 - **Summary:** Our team of four built a leg-mounted tracker that sends motion data to a computer.
 - **Architecture / Stages:** Sensor (MEMS accelerometer) -> Arduino (Readings over I²C) -> Bluetooth (Wireless transfer) -> Python (Desktop analysis)
 - **Technical Highlights:**
